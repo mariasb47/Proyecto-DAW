@@ -1,6 +1,35 @@
+# ---------------------------------------------------------------- Composer
 composer.phar
 /vendor/
 
 # Commit your application's lock file https://getcomposer.org/doc/01-basic-usage.md#commit-your-composer-lock-file-to-version-control
 # You may choose to ignore a library lock file http://getcomposer.org/doc/02-libraries.md#lock-file
 # composer.lock
+
+# ------------------------------------------------- Configuración y secretos
+# Nunca debe subirse: contiene el usuario y la contraseña de la base de datos.
+/config/config.php
+
+# -------------------------------------------------------- Compilación LaTeX
+# Archivos que regenera pdflatex en cada compilación.
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Biber y biblatex
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+
+# ---------------------------------------------- Editor y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
